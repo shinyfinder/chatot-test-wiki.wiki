@@ -1,4 +1,3 @@
-# addemoji
 `/addemoji <url> <name>`
 
 **Additional required permissions for Chatot**: Create expressions
