@@ -72,7 +72,7 @@ Staff:
 ### All Commands
 
 Server Management:
-* [addemoji](./commands/addemoji): Adds an image to the server as an emoji
+* [addemoji](./addemoji): Adds an image to the server as an emoji
 * config: Various subcommands to manage server configurations (verify, tickets, etc)
 * custom: Manages prefix commands (i.e. !rule1) for the server
 * edit: Edits a modpost
@@ -89,7 +89,7 @@ Server Management:
 
 
 Moderation:
-* [ban](./commands/ban): Bans a user 
+* [ban](./ban): Bans a user 
 * checkgban: Checks gban servers for ability to ban a user
 * find: Locates a user's profile/ban/alts
 * gban: Bans a user from all official and opted-in servers
