@@ -72,76 +72,76 @@ Staff:
 ### All Commands
 
 Server Management:
-* [addemoji](./Commands#addemoji): Adds an image to the server as an emoji
-* [config](./Commands#config): Various subcommands to manage server configurations (verify, tickets, etc)
-* [custom](./Commands#custom): Manages prefix commands (i.e. !rule1) for the server
-* [edit](./Commands#edit): Edits a modpost
-* [emojistats](./Commands#emojistats): Dumps emoji usage in server
-* [keepalive](./Commands#keepalive): Prevents a thread from archiving
-* [modpost](./Commands#modpost): Creats a message any server staff can edit
-* [perms](./Commands#perms): Explains a users permissions
-* [rater](./Commands#rater): Manages the RMT rater database
-* [reactrole](./Commands#reactrole): Setups a post users can react to to receive roles
-* [rmt](./Commands#rmt): Manages the RMT channels and retrieves post counts
-* [role](./Commands#role): Manages the userlist of a role
-* [tourpings](./Commands#tourpings): Manages the Discord ping relay system
-* [(un)sticky](./Commands#unsticky): Keeps a message pinned to the top
+* [addemoji](./commands/addemoji): Adds an image to the server as an emoji
+* config: Various subcommands to manage server configurations (verify, tickets, etc)
+* custom: Manages prefix commands (i.e. !rule1) for the server
+* edit: Edits a modpost
+* emojistats: Dumps emoji usage in server
+* keepalive: Prevents a thread from archiving
+* modpost: Creats a message any server staff can edit
+* perms: Explains a users permissions
+* rater: Manages the RMT rater database
+* reactrole: Setups a post users can react to to receive roles
+* rmt: Manages the RMT channels and retrieves post counts
+* role: Manages the userlist of a role
+* tourpings: Manages the Discord ping relay system
+* (un)sticky: Keeps a message pinned to the top
 
 
 Moderation:
-* [ban](./Commands#addemoji): Bans a user 
-* [checkgban](./Commands#checkgban): Checks gban servers for ability to ban a user
-* [find](./Commands#find): Locates a user's profile/ban/alts
-* [gban](./Commands#gban): Bans a user from all official and opted-in servers
-* [gkick](./Commands#gkick): Kicks a user from all official and opted-in servers
-* [gunban](./Commands#gunban): ~~Bans guns from the chat~~ Unbans a user who was gbanned
-* [kick](./Commands#kick): Kicks a user
-* [modlog](./Commands#modlog): Lists punishments against a user
-* [multiban](./Commands#multiban): Bans a user from multiple servers
-* [multiunban](./Commands#multiunban): Unbans a user from multiple servers
-* [opt](./Commands#opt): Manages gban subscription
-* [syncgban](./Commands#syncgban): Ensures all gbans are enforced
-* [timeout](./Commands#timeout): Times out a user
-* [whois](./Commands#whois): Prints a user's forum/Discord connections
+* [ban](./commands/ban): Bans a user 
+* checkgban: Checks gban servers for ability to ban a user
+* find: Locates a user's profile/ban/alts
+* gban: Bans a user from all official and opted-in servers
+* gkick: Kicks a user from all official and opted-in servers
+* gunban: ~~Bans guns from the chat~~ Unbans a user who was gbanned
+* kick: Kicks a user
+* modlog: Lists punishments against a user
+* multiban: Bans a user from multiple servers
+* multiunban: Unbans a user from multiple servers
+* opt: Manages gban subscription
+* syncgban: Ensures all gbans are enforced
+* timeout: Times out a user
+* whois: Prints a user's forum/Discord connections
 
 
 Info:
-* [commands](./Commands#commands): Prints popular commands list
-* [dex](./Commands#dex): Links to a SmogDex analysis
-* [directory](./Commands#directory): Links to the Smogon Discord server directory
-* [dt](/Commands#dt): Looks up info about a Pokemon/move/ability/item/etc
-* [learn](./Commands#learn): If any how a Pokemon learns a move
-* [randbats](./Commands#randbats): Displays the possible sets in PS's randbats
-* [raters](./Commands#raters): Displays those who rate RMTs for a format
-* [servers](./Commands#servers): Lists Chatot servers/server info
-* [sprite](./Commands#sprite): Posts a Pokemon's sprite image
-* [tier](./Commands#tier): Posts the SmogDex resources for a format
-* [weakness](./Commands#weakness): Displays the type weaknesses for a Pokemon/type combo
-* [wiki](./Commands#wiki): Links to this wiki
+* commands: Prints popular commands list
+* dex: Links to a SmogDex analysis
+* directory: Links to the Smogon Discord server directory
+* dt: Looks up info about a Pokemon/move/ability/item/etc
+* learn: If any how a Pokemon learns a move
+* randbats: Displays the possible sets in PS's randbats
+* raters: Displays those who rate RMTs for a format
+* servers: Lists Chatot servers/server info
+* sprite: Posts a Pokemon's sprite image
+* tier: Posts the SmogDex resources for a format
+* weakness: Displays the type weaknesses for a Pokemon/type combo
+* wiki: Links to this wiki
 
 
 Utilities:
-* [convert](./Commands#convert): Converts popular measurements between units
-* [deletemydata](./Commands#deletemydata): Removes instances of your user id from the databases
-* [fc](./Commands#fc): Manages your list of Friend Codes
-* [games](./Commands#games): Starts a game with Chatot
-* [livetour](./Commands#livetour): Creates a post users can react to to signup for a live tour
-* [ping](./Commands#ping): See if the bot is responding
-* [randrex](./Commands#randrex): Posts a picture of Rex, the dog.
-* [reactors](./Commands#reactors): Lists who reacted to a message
-* [remindme](./Commands#remindme): Creates a reminder message at the specified time
-* [rmtpings](./Commands#rmtpings): Sets your subscription to the ping system for new RMTs based on your Discord status
-* [timestamp](./Commands#timestamp): Posts a datetime as a Discord timestamp that renders in each person's timezone
-* [verify](./Commands#verify): Links your Smogon forum and Discord accounts
+* convert: Converts popular measurements between units
+* deletemydata: Removes instances of your user id from the databases
+* fc: Manages your list of Friend Codes
+* games: Starts a game with Chatot
+* livetour: Creates a post users can react to to signup for a live tour
+* ping: See if the bot is responding
+* randrex: Posts a picture of Rex, the dog.
+* reactors: Lists who reacted to a message
+* remindme: Creates a reminder message at the specified time
+* rmtpings: Sets your subscription to the ping system for new RMTs based on your Discord status
+* timestamp: Posts a datetime as a Discord timestamp that renders in each person's timezone
+* verify: Links your Smogon forum and Discord accounts
 
 
 Dev:
-* [bulkdelete](./Commands#bulkdelete): Deletes multiple messages
-* [channels](./Commands#channels): Fetches a channel
-* [dumpunverified](./Commands#dumpunverified): Retrieves users who were manually verified
-* [messagefetch](./Commands#messagefetch): Fetches a message
-* [popgban](./Commands#popgban): Populates the database of gbans
-* [reload](./Commands#reload): Reloads a command/event execution
-* [syncdb](./Commands#syncdb): Ensures the database is up to date
-* [testnotify](./Commands#testnotify): Tests the Discord notification system
+* bulkdelete: Deletes multiple messages
+* channels: Fetches a channel
+* dumpunverified: Retrieves users who were manually verified
+* messagefetch: Fetches a message
+* popgban: Populates the database of gbans
+* reload: Reloads a command/event execution
+* syncdb: Ensures the database is up to date
+* testnotify: Tests the Discord notification system
 
