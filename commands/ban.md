@@ -1,20 +1,20 @@
+## Usage
+*Availability: All Guilds*
+
 `/ban <user> [timeframe] [reason] [dm]`
 
-**Additional required permissions for Chatot**: Ban user
+* `user`: Username (id) of the person to be banned. The user does not need to be in the server.
+* `timeframe`: Time over which the users messages are to be deleted (defaults to none deleted if not specified)
+* `reason`: Reason for the audit log (not sent to the user)
+* `dm`: Message to be sent to the user. Does not DM if not provided
 
-**Description**: Bans a user from the guild in which the command is used.
+## Permissions
+* **Chatot**: Ban Members
+* **Users**: Ban Members
 
-**Scope**: All guilds
+## Description
 
-**Default permissions users must have**: Ban members
-
-`user`: Username (id) of the person to be banned. The user does not need to be in the server.
-
-`timeframe`: Time over which the users messages are to be deleted (defaults to none deleted if not specified)
-
-`reason`: Reason for the audit log (not sent to the user)
-
-`dm`: Message to be sent to the user. Does not DM if not provided
+*Bans a user from the guild in which the command is used.*
 
 If a `dm` string is provided, the DM that is sent takes the form of the following:
 
