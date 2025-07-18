@@ -14,7 +14,7 @@
 
 ## Description
 
-*Bans a user from the guild in which the command is used.*
+*Summary: Bans a user from the guild in which the command is used.*
 
 If a `dm` string is provided, the DM that is sent takes the form of the following:
 
