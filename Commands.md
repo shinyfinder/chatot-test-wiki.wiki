@@ -71,6 +71,8 @@ Staff:
 
 ### All Commands
 
+[config cc add](config-cc-add)
+
 Server Management:
 * [addemoji](./addemoji): Adds an image to the server as an emoji
 * config: Various subcommands to manage server configurations (verify, tickets, etc)
